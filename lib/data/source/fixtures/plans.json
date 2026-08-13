@@ -1,0 +1,74 @@
+{
+ "months": [
+  "May 2026",
+  "Jun 2026",
+  "Jul 2026",
+  "Aug 2026",
+  "Sep 2026",
+  "Oct 2026",
+  "Nov 2026",
+  "Dec 2026"
+ ],
+ "structs": {
+  "INV-2026-0024": {
+   "project": "Website & mobile app",
+   "upfrontPct": 0.3333333333333333,
+   "n": 4,
+   "start": 0
+  },
+  "INV-2026-0021": {
+   "project": "Retail replatform",
+   "upfrontPct": 0.4,
+   "n": 3,
+   "start": 1
+  },
+  "INV-2026-0022": {
+   "project": "Brand refresh",
+   "upfrontPct": 0.5,
+   "n": 2,
+   "start": 2
+  },
+  "INV-2026-0020": {
+   "project": "Internal tools",
+   "upfrontPct": 0.25,
+   "n": 4,
+   "start": 2
+  },
+  "INV-2026-0112": {
+   "project": "Always-on campaign",
+   "upfrontPct": 0.3333333333333333,
+   "n": 3,
+   "start": 1
+  },
+  "INV-2026-0111": {
+   "project": "Lead gen programme",
+   "upfrontPct": 0.4,
+   "n": 2,
+   "start": 2
+  },
+  "INV-2026-0043": {
+   "project": "MVP build",
+   "upfrontPct": 0.5,
+   "n": 2,
+   "start": 2
+  },
+  "INV-2026-0042": {
+   "project": "Brand and launch",
+   "upfrontPct": 0.3,
+   "n": 3,
+   "start": 1
+  },
+  "INV-2026-0208": {
+   "project": "Platform rollout",
+   "upfrontPct": 0.25,
+   "n": 4,
+   "start": 0
+  },
+  "INV-2026-0207": {
+   "project": "Security review",
+   "upfrontPct": 0.5,
+   "n": 2,
+   "start": 2
+  }
+ }
+}

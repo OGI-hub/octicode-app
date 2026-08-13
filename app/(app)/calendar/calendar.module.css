@@ -1,0 +1,159 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--oc-border-soft);
+  border-top: 1px solid var(--oc-border-soft);
+}
+
+.weekday {
+  background: var(--oc-surface);
+  padding: 10px var(--oc-space-3);
+  font-size: 11px;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  font-weight: var(--oc-weight-medium);
+  color: var(--oc-text-faint);
+}
+
+.day {
+  background: var(--oc-surface);
+  min-height: 118px;
+  padding: var(--oc-space-2) 10px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.dayOutside {
+  background: #fbfbfc;
+}
+
+.dayNumber {
+  font-size: var(--oc-size-label);
+  font-weight: var(--oc-weight-medium);
+  color: var(--oc-text-subtle);
+}
+
+.dayToday {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 24px;
+  height: 24px;
+  padding: 0 6px;
+  border-radius: var(--oc-radius-pill);
+  background: var(--oc-blue-primary);
+  color: var(--oc-white);
+  font-weight: var(--oc-weight-semibold);
+}
+
+.event {
+  border-radius: 6px;
+  padding: 5px 7px;
+  font-size: var(--oc-size-helper);
+  line-height: 1.35;
+  border-left: 3px solid transparent;
+}
+
+.eventClient {
+  display: block;
+  font-weight: var(--oc-weight-medium);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.eventOverdue {
+  background: var(--oc-danger-bg);
+  color: var(--oc-danger);
+  border-left-color: var(--oc-danger);
+}
+
+.eventSoon {
+  background: var(--oc-warning-bg);
+  color: var(--oc-warning);
+  border-left-color: var(--oc-warning);
+}
+
+.eventScheduled {
+  background: var(--oc-blue-050);
+  color: var(--oc-blue-primary);
+  border-left-color: var(--oc-blue-primary);
+}
+
+.legend {
+  display: flex;
+  gap: var(--oc-space-4);
+  flex-wrap: wrap;
+  padding: var(--oc-space-3) var(--oc-space-5);
+  border-top: 1px solid var(--oc-border-soft);
+  font-size: var(--oc-size-helper);
+  color: var(--oc-text-subtle);
+}
+
+.legendItem {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.legendSwatch {
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+  border-left-width: 4px;
+  border-left-style: solid;
+}
+
+/* Sous 900 px, la grille 7 colonnes devient illisible : on bascule sur une
+   liste chronologique des échéances, qui répond à la même question. */
+@media (max-width: 900px) {
+  .grid {
+    display: none;
+  }
+}
+
+.agenda {
+  display: none;
+  flex-direction: column;
+}
+
+@media (max-width: 900px) {
+  .agenda {
+    display: flex;
+  }
+}
+
+.agendaDay {
+  display: flex;
+  gap: var(--oc-space-3);
+  padding: var(--oc-space-3) var(--oc-space-4);
+  border-bottom: 1px solid var(--oc-border-soft);
+}
+
+.agendaDate {
+  flex: none;
+  width: 46px;
+  text-align: center;
+}
+
+.agendaDayNum {
+  font-size: var(--oc-size-section-title);
+  font-weight: var(--oc-weight-semibold);
+  line-height: 1.1;
+}
+
+.agendaDayLabel {
+  font-size: 11px;
+  text-transform: uppercase;
+  color: var(--oc-text-faint);
+}
+
+.agendaEvents {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}

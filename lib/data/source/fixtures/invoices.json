@@ -1,0 +1,152 @@
+[
+ {
+  "orgId": "octicode",
+  "num": "INV-2026-0024",
+  "client": "ABC Company",
+  "total": 60000,
+  "paid": 30000,
+  "balance": 30000,
+  "due": "15 Aug",
+  "status": "Partial"
+ },
+ {
+  "orgId": "octicode",
+  "num": "INV-2026-0023",
+  "client": "XYZ Digital",
+  "total": 15000,
+  "paid": 15000,
+  "balance": 0,
+  "due": "10 Aug",
+  "status": "Paid"
+ },
+ {
+  "orgId": "octicode",
+  "num": "INV-2026-0022",
+  "client": "Marina Group",
+  "total": 25000,
+  "paid": 0,
+  "balance": 25000,
+  "due": "01 Aug",
+  "status": "Overdue"
+ },
+ {
+  "orgId": "octicode",
+  "num": "INV-2026-0021",
+  "client": "Atlas Retail",
+  "total": 47000,
+  "paid": 32000,
+  "balance": 15000,
+  "due": "12 Aug",
+  "status": "Partial"
+ },
+ {
+  "orgId": "octicode",
+  "num": "INV-2026-0020",
+  "client": "John Ltd",
+  "total": 32000,
+  "paid": 0,
+  "balance": 32000,
+  "due": "18 Aug",
+  "status": "Sent"
+ },
+ {
+  "orgId": "octicode",
+  "num": "INV-2026-0019",
+  "client": "ABC Company",
+  "total": 18000,
+  "paid": 18000,
+  "balance": 0,
+  "due": "28 Jul",
+  "status": "Paid"
+ },
+ {
+  "orgId": "octigrowth",
+  "num": "INV-2026-0112",
+  "client": "Nexa Media",
+  "total": 36000,
+  "paid": 24000,
+  "balance": 12000,
+  "due": "20 Aug",
+  "status": "Partial"
+ },
+ {
+  "orgId": "octigrowth",
+  "num": "INV-2026-0111",
+  "client": "Souss Logistics",
+  "total": 20000,
+  "paid": 16000,
+  "balance": 4000,
+  "due": "08 Aug",
+  "status": "Overdue"
+ },
+ {
+  "orgId": "octigrowth",
+  "num": "INV-2026-0110",
+  "client": "Bright Labs",
+  "total": 18000,
+  "paid": 18000,
+  "balance": 0,
+  "due": "02 Aug",
+  "status": "Paid"
+ },
+ {
+  "orgId": "octistart",
+  "num": "INV-2026-0043",
+  "client": "Kite Studio",
+  "total": 24000,
+  "paid": 12000,
+  "balance": 12000,
+  "due": "16 Aug",
+  "status": "Partial"
+ },
+ {
+  "orgId": "octistart",
+  "num": "INV-2026-0042",
+  "client": "Zenith Foods",
+  "total": 14000,
+  "paid": 8000,
+  "balance": 6000,
+  "due": "03 Aug",
+  "status": "Overdue"
+ },
+ {
+  "orgId": "octistart",
+  "num": "INV-2026-0041",
+  "client": "Praxis Legal",
+  "total": 12000,
+  "paid": 12000,
+  "balance": 0,
+  "due": "27 Jul",
+  "status": "Paid"
+ },
+ {
+  "orgId": "octisight",
+  "num": "INV-2026-0208",
+  "client": "Northwind Bank",
+  "total": 32000,
+  "paid": 24000,
+  "balance": 8000,
+  "due": "22 Aug",
+  "status": "Partial"
+ },
+ {
+  "orgId": "octisight",
+  "num": "INV-2026-0207",
+  "client": "Helix Health",
+  "total": 18000,
+  "paid": 13000,
+  "balance": 5000,
+  "due": "06 Aug",
+  "status": "Overdue"
+ },
+ {
+  "orgId": "octisight",
+  "num": "INV-2026-0206",
+  "client": "Vertex Energy",
+  "total": 14000,
+  "paid": 14000,
+  "balance": 0,
+  "due": "01 Aug",
+  "status": "Paid"
+ }
+]

@@ -1,0 +1,146 @@
+/**
+ * Tokens de design OctiCode.
+ *
+ * Source : OctiCode_App_UI_Brand_Brief.md §2, §3, §6, §8.
+ * Ce fichier est le contrat entre le design et le code — les valeurs ici
+ * correspondent une à une aux variables Figma attendues au §11 du brief.
+ * Aucun composant ne doit écrire une couleur ou un espacement en dur.
+ */
+
+:root {
+  /* --- Couleurs de marque (brief §2) ------------------------------------ */
+  --oc-blue-primary: #0d47a1;
+  --oc-blue-primary-hover: #093679;
+  --oc-blue-secondary: #2196f3;
+  --oc-blue-accent: #3f51b5;
+  --oc-grey-light: #efefef;
+  --oc-black: #000000;
+  --oc-white: #ffffff;
+
+  /* --- Bleus dérivés -----------------------------------------------------
+     Teintes pâles pour les fonds sélectionnés et les remplissages de
+     graphiques. Le brief impose 10–15 % de bleu seulement : ces valeurs
+     permettent de signaler sans saturer. */
+  --oc-blue-050: #edf1f7;
+  --oc-blue-100: #e3eaf5;
+  --oc-blue-200: #dceafb;
+  --oc-blue-300: #c7d8f0;
+  --oc-blue-400: #90beef;
+  --oc-blue-500: #64b5f6;
+
+  /* --- Neutres ----------------------------------------------------------- */
+  --oc-text: #000000;
+  /* Ces trois gris sont calés sur le seuil WCAG AA (4.5:1) mesuré non pas sur
+     blanc seulement, mais aussi sur le canvas #EFEFEF et sur le bleu pâle
+     #E3EAF5 des éléments sélectionnés — c'est le fond le plus défavorable de
+     l'interface. Les valeurs du prototype (#6E6E6E, #767676) y échouaient. */
+  --oc-text-muted: #5a5a5a; /* 6.90 blanc · 6.00 canvas · 5.70 bleu pâle */
+  --oc-text-subtle: #636363; /* 6.01 · 5.22 · 4.96 */
+  --oc-text-faint: #666666; /* 5.74 · 4.99 · 4.74 */
+  --oc-border: rgba(0, 0, 0, 0.1);
+  --oc-border-strong: rgba(0, 0, 0, 0.2);
+  --oc-border-soft: rgba(0, 0, 0, 0.08);
+  --oc-surface: #ffffff;
+  --oc-canvas: #efefef;
+  --oc-scrollbar: #cfd6e0;
+
+  /* --- États sémantiques -------------------------------------------------
+     Retenus, comme demandé au §2. Le rouge n'apparaît que sur les retards. */
+  --oc-danger: #c62828;
+  --oc-danger-bg: #fdecea;
+  --oc-warning: #8a5410;
+  --oc-warning-bg: #fdf3e3;
+  --oc-success: #0d47a1;
+  --oc-success-bg: #e3eaf5;
+  --oc-info: #2196f3;
+  --oc-info-bg: #e8f3fe;
+
+  /* --- Typographie (brief §3) -------------------------------------------- */
+  --oc-font: 'General Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --oc-size-page-title: 28px;
+  --oc-size-section-title: 20px;
+  --oc-size-card-title: 16px;
+  --oc-size-body: 14px;
+  --oc-size-label: 13px;
+  --oc-size-helper: 12px;
+  --oc-size-micro: 11.5px;
+
+  --oc-weight-light: 300;
+  --oc-weight-regular: 400;
+  --oc-weight-medium: 500;
+  --oc-weight-semibold: 600;
+
+  /* --- Espacement : grille 8 px (brief §6) -------------------------------- */
+  --oc-space-1: 4px;
+  --oc-space-2: 8px;
+  --oc-space-3: 12px;
+  --oc-space-4: 16px;
+  --oc-space-5: 24px;
+  --oc-space-6: 32px;
+  --oc-space-7: 48px;
+
+  /* --- Formes (brief §8) -------------------------------------------------- */
+  --oc-radius-card: 10px;
+  --oc-radius-button: 8px;
+  --oc-radius-input: 8px;
+  --oc-radius-pill: 999px;
+  --oc-input-height: 40px;
+
+  --oc-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --oc-shadow-md: 0 4px 14px rgba(0, 0, 0, 0.08);
+  --oc-shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.14);
+
+  /* --- Structure ---------------------------------------------------------- */
+  --oc-sidebar-width: 238px;
+  --oc-topbar-height: 64px;
+
+  /* --- Cible tactile (brief §9) ------------------------------------------- */
+  --oc-touch-target: 44px;
+}
+
+/**
+ * Sous 768 px, le corps de texte passe à 16 px : le brief §9 demande un
+ * minimum de 16 px « où c'est praticable », et sur mobile c'est praticable.
+ * Les titres se resserrent pour compenser.
+ */
+@media (max-width: 767px) {
+  :root {
+    --oc-size-body: 16px;
+    --oc-size-page-title: 24px;
+    --oc-size-section-title: 18px;
+  }
+}
+
+/**
+ * Polices auto-hébergées.
+ *
+ * Décommenter après `npm run fonts`, puis retirer les <link> Fontshare de
+ * app/layout.tsx. Objectif : plus de dépendance CDN au premier rendu.
+ */
+/*
+@font-face {
+  font-family: 'General Sans';
+  src: url('/fonts/GeneralSans-Light.woff2') format('woff2');
+  font-weight: 300;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'General Sans';
+  src: url('/fonts/GeneralSans-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'General Sans';
+  src: url('/fonts/GeneralSans-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'General Sans';
+  src: url('/fonts/GeneralSans-Semibold.woff2') format('woff2');
+  font-weight: 600;
+  font-display: swap;
+}
+*/

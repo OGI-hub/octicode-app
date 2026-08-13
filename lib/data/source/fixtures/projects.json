@@ -1,0 +1,38 @@
+[
+ {
+  "id": "web-app",
+  "name": "Website & mobile app",
+  "client": "ABC Company",
+  "plan": "INV-2026-0024",
+  "revenue": 90000,
+  "cost": 58400,
+  "status": "In progress"
+ },
+ {
+  "id": "replatform",
+  "name": "Retail replatform",
+  "client": "Atlas Retail",
+  "plan": "INV-2026-0021",
+  "revenue": 47000,
+  "cost": 26900,
+  "status": "In progress"
+ },
+ {
+  "id": "campaign",
+  "name": "Brand campaign",
+  "client": "Nexa Media",
+  "plan": "INV-2026-0112",
+  "revenue": 36000,
+  "cost": 24600,
+  "status": "In progress"
+ },
+ {
+  "id": "portal",
+  "name": "Legal portal",
+  "client": "Praxis Legal",
+  "plan": "INV-2026-0041",
+  "revenue": 12000,
+  "cost": 6100,
+  "status": "Delivered"
+ }
+]

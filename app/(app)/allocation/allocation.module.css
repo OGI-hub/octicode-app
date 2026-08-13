@@ -1,0 +1,141 @@
+.scroll {
+  overflow-x: auto;
+}
+
+.heat {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 4px;
+  padding: var(--oc-space-3) var(--oc-space-4);
+}
+
+.heat th {
+  font-size: 11px;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--oc-text-faint);
+  font-weight: var(--oc-weight-medium);
+  text-align: left;
+  padding-bottom: 4px;
+}
+
+.nameCol {
+  min-width: 190px;
+  text-align: left;
+}
+
+.weekCol {
+  text-align: center;
+  min-width: 62px;
+}
+
+.person {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.personName {
+  display: block;
+  font-size: var(--oc-size-label);
+  font-weight: var(--oc-weight-medium);
+  color: var(--oc-text);
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.personRole {
+  display: block;
+  font-size: var(--oc-size-helper);
+  color: var(--oc-text-subtle);
+  text-transform: none;
+  letter-spacing: 0;
+  font-weight: var(--oc-weight-regular);
+}
+
+.cell {
+  text-align: center;
+  border-radius: 6px;
+  padding: 9px 6px;
+  font-size: var(--oc-size-helper);
+  font-weight: var(--oc-weight-medium);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.cell abbr {
+  text-decoration: none;
+  border: 0;
+}
+
+/* Cinq paliers de charge. La valeur reste écrite dans chaque cellule : la
+   couleur hiérarchise, elle n'informe pas seule (brief §9). */
+.over {
+  background: var(--oc-danger-bg);
+  color: var(--oc-danger);
+}
+
+.full {
+  background: var(--oc-blue-primary);
+  color: var(--oc-white);
+}
+
+.high {
+  background: var(--oc-blue-400);
+  color: #08315f;
+}
+
+.mid {
+  background: var(--oc-blue-200);
+  color: var(--oc-blue-primary);
+}
+
+.low {
+  background: var(--oc-blue-050);
+  color: var(--oc-text-subtle);
+}
+
+.legend {
+  display: flex;
+  gap: var(--oc-space-4);
+  flex-wrap: wrap;
+  padding: var(--oc-space-3) var(--oc-space-4);
+  border-top: 1px solid var(--oc-border-soft);
+  font-size: var(--oc-size-helper);
+  color: var(--oc-text-muted);
+}
+
+.legendItem {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.legendSwatch {
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+  border: 1px solid var(--oc-border-soft);
+}
+
+.bookingList {
+  list-style: none;
+  margin: 4px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.booking {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--oc-space-3);
+  font-size: var(--oc-size-label);
+}
+
+@media (max-width: 767px) {
+  .nameCol {
+    min-width: 150px;
+  }
+}

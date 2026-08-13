@@ -1,0 +1,62 @@
+[
+ {
+  "name": "Fatima Zahra",
+  "company": "Sahara Tours",
+  "value": 40000,
+  "source": "Referral",
+  "owner": "Yaaqoub S.",
+  "stage": "New",
+  "created": 7,
+  "initials": "ST"
+ },
+ {
+  "name": "Anas Chakib",
+  "company": "Medina Hotels",
+  "value": 30000,
+  "source": "Website form",
+  "owner": "Yaaqoub S.",
+  "stage": "New",
+  "created": 7,
+  "initials": "MH"
+ },
+ {
+  "name": "Hicham Berrada",
+  "company": "Casa Motors",
+  "value": 65000,
+  "source": "LinkedIn",
+  "owner": "Kamal B.",
+  "stage": "Contacted",
+  "created": 6,
+  "initials": "CM"
+ },
+ {
+  "name": "Nabil Serghini",
+  "company": "Rif Organics",
+  "value": 55000,
+  "source": "Referral",
+  "owner": "Yaaqoub S.",
+  "stage": "Qualified",
+  "created": 7,
+  "initials": "RO"
+ },
+ {
+  "name": "Yasmine Kabbaj",
+  "company": "Tanger Freight",
+  "value": 85000,
+  "source": "Cold email",
+  "owner": "Kamal B.",
+  "stage": "Qualified",
+  "created": 6,
+  "initials": "TF"
+ },
+ {
+  "name": "Ines Chraibi",
+  "company": "Bright Labs",
+  "value": 18000,
+  "source": "Referral",
+  "owner": "Kamal B.",
+  "stage": "Converted",
+  "created": 5,
+  "initials": "BL"
+ }
+]

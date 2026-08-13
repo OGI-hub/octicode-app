@@ -1,0 +1,212 @@
+/**
+ * Mise en page d'un document commercial — devis ou facture.
+ *
+ * C'est le seul endroit de l'application qui doit tenir à l'impression :
+ * le document est envoyé au client. D'où le format fixe en A4 et le bloc
+ * @media print en bas.
+ */
+
+.sheet {
+  background: var(--oc-surface);
+  border: 1px solid var(--oc-border);
+  border-radius: var(--oc-radius-card);
+  box-shadow: var(--oc-shadow-sm);
+  padding: var(--oc-space-7);
+  max-width: 900px;
+}
+
+.head {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--oc-space-5);
+  flex-wrap: wrap;
+  padding-bottom: var(--oc-space-5);
+  border-bottom: 1px solid var(--oc-border-soft);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: var(--oc-space-3);
+  flex: 1;
+  min-width: 220px;
+}
+
+/* Le brief §4 impose de préserver les proportions du logo et de ménager
+   une zone de respiration autour. Largeur fixe, hauteur automatique. */
+.logo {
+  width: 46px;
+  height: 46px;
+  flex: none;
+}
+
+.brandName {
+  font-size: var(--oc-size-section-title);
+  font-weight: var(--oc-weight-semibold);
+  line-height: 1.2;
+}
+
+.brandLegal {
+  font-size: var(--oc-size-helper);
+  color: var(--oc-text-subtle);
+  margin-top: 2px;
+}
+
+.docMeta {
+  text-align: right;
+  min-width: 200px;
+}
+
+.docKind {
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--oc-text-faint);
+  font-weight: var(--oc-weight-medium);
+}
+
+.docNum {
+  font-size: var(--oc-size-page-title);
+  font-weight: var(--oc-weight-semibold);
+  line-height: 1.15;
+  margin-top: 2px;
+}
+
+.parties {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: var(--oc-space-5);
+  padding: var(--oc-space-5) 0;
+}
+
+.partyLabel {
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--oc-text-faint);
+  font-weight: var(--oc-weight-medium);
+  margin-bottom: 6px;
+}
+
+.partyName {
+  font-size: var(--oc-size-card-title);
+  font-weight: var(--oc-weight-semibold);
+}
+
+.partyLine {
+  font-size: var(--oc-size-label);
+  color: var(--oc-text-muted);
+  margin-top: 3px;
+}
+
+.items {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: var(--oc-space-2);
+}
+
+.items th {
+  text-align: left;
+  font-size: 11px;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--oc-text-faint);
+  font-weight: var(--oc-weight-medium);
+  padding: var(--oc-space-3) var(--oc-space-2);
+  border-bottom: 1px solid var(--oc-border);
+}
+
+.items td {
+  padding: 14px var(--oc-space-2);
+  border-bottom: 1px solid var(--oc-border-soft);
+  vertical-align: top;
+  font-size: var(--oc-size-body);
+}
+
+.itemDesc {
+  font-weight: var(--oc-weight-medium);
+}
+
+.itemNote {
+  font-size: var(--oc-size-helper);
+  color: var(--oc-text-subtle);
+  margin-top: 2px;
+}
+
+.right {
+  text-align: right;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.totals {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: var(--oc-space-4);
+}
+
+.totalsBox {
+  width: 100%;
+  max-width: 320px;
+}
+
+.totalRow {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--oc-space-4);
+  padding: 7px 0;
+  font-size: var(--oc-size-body);
+  color: var(--oc-text-muted);
+}
+
+.totalGrand {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--oc-space-4);
+  padding: var(--oc-space-3) 0 0;
+  margin-top: var(--oc-space-2);
+  border-top: 1px solid var(--oc-border);
+  font-size: var(--oc-size-section-title);
+  font-weight: var(--oc-weight-semibold);
+  color: var(--oc-text);
+}
+
+.footer {
+  margin-top: var(--oc-space-6);
+  padding-top: var(--oc-space-4);
+  border-top: 1px solid var(--oc-border-soft);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: var(--oc-space-4);
+  font-size: var(--oc-size-helper);
+  color: var(--oc-text-subtle);
+}
+
+.footerTerm {
+  color: var(--oc-text-faint);
+  margin-bottom: 2px;
+}
+
+.footerValue {
+  color: var(--oc-text-muted);
+  font-weight: var(--oc-weight-medium);
+}
+
+@media (max-width: 767px) {
+  .sheet {
+    padding: var(--oc-space-4);
+  }
+
+  .docMeta {
+    text-align: left;
+  }
+}
+
+@media print {
+  .sheet {
+    border: 0;
+    box-shadow: none;
+    max-width: none;
+    padding: 0;
+  }
+}

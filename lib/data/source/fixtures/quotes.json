@@ -1,0 +1,152 @@
+[
+ {
+  "orgId": "octicode",
+  "num": "QUO-2026-024",
+  "client": "ABC Company",
+  "date": "09 Aug",
+  "expiry": "23 Aug",
+  "amount": 90000,
+  "status": "Sent",
+  "by": "Kamal B."
+ },
+ {
+  "orgId": "octicode",
+  "num": "QUO-2026-023",
+  "client": "Atlas Retail",
+  "date": "02 Aug",
+  "expiry": "16 Aug",
+  "amount": 35000,
+  "status": "Accepted",
+  "by": "Yaaqoub S."
+ },
+ {
+  "orgId": "octicode",
+  "num": "QUO-2026-022",
+  "client": "Marina Group",
+  "date": "28 Jul",
+  "expiry": "11 Aug",
+  "amount": 25000,
+  "status": "Draft",
+  "by": "Kamal B."
+ },
+ {
+  "orgId": "octicode",
+  "num": "QUO-2026-021",
+  "client": "John Ltd",
+  "date": "20 Jul",
+  "expiry": "03 Aug",
+  "amount": 60000,
+  "status": "Accepted",
+  "by": "Yaaqoub S."
+ },
+ {
+  "orgId": "octicode",
+  "num": "QUO-2026-020",
+  "client": "XYZ Digital",
+  "date": "15 Jul",
+  "expiry": "29 Jul",
+  "amount": 10000,
+  "status": "Rejected",
+  "by": "Kamal B."
+ },
+ {
+  "orgId": "octicode",
+  "num": "QUO-2026-019",
+  "client": "ABC Company",
+  "date": "10 Jul",
+  "expiry": "24 Jul",
+  "amount": 12000,
+  "status": "Expired",
+  "by": "Yaaqoub S."
+ },
+ {
+  "orgId": "octigrowth",
+  "num": "QUO-2026-088",
+  "client": "Nexa Media",
+  "date": "06 Aug",
+  "expiry": "20 Aug",
+  "amount": 30000,
+  "status": "Sent",
+  "by": "Yaaqoub S."
+ },
+ {
+  "orgId": "octigrowth",
+  "num": "QUO-2026-087",
+  "client": "Bright Labs",
+  "date": "29 Jul",
+  "expiry": "12 Aug",
+  "amount": 18000,
+  "status": "Accepted",
+  "by": "Kamal B."
+ },
+ {
+  "orgId": "octigrowth",
+  "num": "QUO-2026-086",
+  "client": "Souss Logistics",
+  "date": "18 Jul",
+  "expiry": "01 Aug",
+  "amount": 22000,
+  "status": "Expired",
+  "by": "Yaaqoub S."
+ },
+ {
+  "orgId": "octistart",
+  "num": "QUO-2026-031",
+  "client": "Kite Studio",
+  "date": "05 Aug",
+  "expiry": "19 Aug",
+  "amount": 15000,
+  "status": "Viewed",
+  "by": "Kamal B."
+ },
+ {
+  "orgId": "octistart",
+  "num": "QUO-2026-030",
+  "client": "Praxis Legal",
+  "date": "24 Jul",
+  "expiry": "07 Aug",
+  "amount": 12000,
+  "status": "Accepted",
+  "by": "Yaaqoub S."
+ },
+ {
+  "orgId": "octistart",
+  "num": "QUO-2026-029",
+  "client": "Zenith Foods",
+  "date": "12 Jul",
+  "expiry": "26 Jul",
+  "amount": 9000,
+  "status": "Rejected",
+  "by": "Kamal B."
+ },
+ {
+  "orgId": "octisight",
+  "num": "QUO-2026-061",
+  "client": "Northwind Bank",
+  "date": "07 Aug",
+  "expiry": "21 Aug",
+  "amount": 36000,
+  "status": "Sent",
+  "by": "Kamal B."
+ },
+ {
+  "orgId": "octisight",
+  "num": "QUO-2026-060",
+  "client": "Vertex Energy",
+  "date": "25 Jul",
+  "expiry": "08 Aug",
+  "amount": 24000,
+  "status": "Accepted",
+  "by": "Yaaqoub S."
+ },
+ {
+  "orgId": "octisight",
+  "num": "QUO-2026-059",
+  "client": "Helix Health",
+  "date": "14 Jul",
+  "expiry": "28 Jul",
+  "amount": 16000,
+  "status": "Rejected",
+  "by": "Kamal B."
+ }
+]

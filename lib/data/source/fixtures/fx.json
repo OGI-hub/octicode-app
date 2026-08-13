@@ -1,0 +1,14 @@
+{
+ "rates": {
+  "MAD": 0.092,
+  "USD": 0.92,
+  "EUR": 1,
+  "GBP": 1.17
+ },
+ "currencies": [
+  "MAD",
+  "EUR",
+  "USD",
+  "GBP"
+ ]
+}

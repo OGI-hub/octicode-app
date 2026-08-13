@@ -1,0 +1,29 @@
+[
+ {
+  "desc": "Conception UI/UX",
+  "note": "Cadrage, wireframes, écrans haute fidélité",
+  "qty": 1,
+  "price": 15000,
+  "tax": "0%",
+  "disc": 0,
+  "total": 15000
+ },
+ {
+  "desc": "Développement web",
+  "note": "Front-end Next.js, intégration CMS",
+  "qty": 1,
+  "price": 30000,
+  "tax": "0%",
+  "disc": 0,
+  "total": 30000
+ },
+ {
+  "desc": "Application mobile",
+  "note": "iOS et Android, base de code partagée",
+  "qty": 1,
+  "price": 50000,
+  "tax": "0%",
+  "disc": 5000,
+  "total": 45000
+ }
+]

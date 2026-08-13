@@ -1,0 +1,44 @@
+{
+ "1": [
+  {
+   "client": "Marina Group",
+   "amount": "25,000",
+   "status": "Overdue"
+  }
+ ],
+ "5": [
+  {
+   "client": "ABC Company",
+   "amount": "10,000",
+   "status": "Overdue"
+  }
+ ],
+ "12": [
+  {
+   "client": "Atlas Retail",
+   "amount": "15,000",
+   "status": "Due Soon"
+  }
+ ],
+ "15": [
+  {
+   "client": "ABC Company",
+   "amount": "5,000",
+   "status": "Due Soon"
+  }
+ ],
+ "18": [
+  {
+   "client": "John Ltd",
+   "amount": "32,000",
+   "status": "Upcoming"
+  }
+ ],
+ "25": [
+  {
+   "client": "Atlas Retail",
+   "amount": "12,000",
+   "status": "Upcoming"
+  }
+ ]
+}

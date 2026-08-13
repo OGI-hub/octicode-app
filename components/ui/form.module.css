@@ -1,0 +1,313 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--oc-space-3);
+  max-width: 980px;
+}
+
+.panel {
+  background: var(--oc-surface);
+  border: 1px solid var(--oc-border);
+  border-radius: var(--oc-radius-card);
+  box-shadow: var(--oc-shadow-sm);
+}
+
+.panelHead {
+  display: flex;
+  align-items: center;
+  gap: var(--oc-space-3);
+  padding: var(--oc-space-4) var(--oc-space-5);
+  border-bottom: 1px solid var(--oc-border-soft);
+}
+
+.panelTitle {
+  flex: 1;
+  font-size: var(--oc-size-card-title);
+  font-weight: var(--oc-weight-semibold);
+}
+
+.docNumber {
+  font-size: var(--oc-size-label);
+  font-weight: var(--oc-weight-medium);
+  color: var(--oc-blue-primary);
+  background: var(--oc-blue-050);
+  border-radius: var(--oc-radius-pill);
+  padding: 5px 12px;
+}
+
+.fieldGrid {
+  padding: var(--oc-space-5);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--oc-space-4);
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.label {
+  font-size: var(--oc-size-label);
+  font-weight: var(--oc-weight-medium);
+  color: var(--oc-text-muted);
+}
+
+.input {
+  height: var(--oc-input-height);
+  padding: 0 12px;
+  border: 1px solid var(--oc-border);
+  border-radius: var(--oc-radius-input);
+  background: var(--oc-surface);
+  color: var(--oc-text);
+  font-size: var(--oc-size-body);
+  width: 100%;
+}
+
+.input:hover {
+  border-color: var(--oc-border-strong);
+}
+
+.input:focus {
+  border-color: var(--oc-blue-secondary);
+}
+
+.input[readonly] {
+  background: var(--oc-canvas);
+  color: var(--oc-text-subtle);
+}
+
+.inputSubtle {
+  color: var(--oc-text-muted);
+  font-size: var(--oc-size-label);
+}
+
+.helper {
+  font-size: var(--oc-size-helper);
+  color: var(--oc-text-subtle);
+}
+
+/* ----------------------------------------------------------------- lignes */
+
+.lines {
+  display: flex;
+  flex-direction: column;
+}
+
+.line {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: var(--oc-space-4);
+  padding: var(--oc-space-4) var(--oc-space-5);
+  border-bottom: 1px solid var(--oc-border-soft);
+}
+
+.line:last-child {
+  border-bottom: 0;
+}
+
+.lineMain {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.lineNumbers {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--oc-space-2);
+}
+
+.lineField {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+  flex: 1;
+}
+
+.lineLabel {
+  font-size: var(--oc-size-helper);
+  color: var(--oc-text-faint);
+  white-space: nowrap;
+}
+
+.lineTotal {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  align-items: flex-end;
+  min-width: 82px;
+}
+
+.lineTotalValue {
+  height: var(--oc-input-height);
+  display: flex;
+  align-items: center;
+  font-weight: var(--oc-weight-semibold);
+  font-variant-numeric: tabular-nums;
+}
+
+.removeButton {
+  width: var(--oc-input-height);
+  height: var(--oc-input-height);
+  flex: none;
+  border: 1px solid var(--oc-border);
+  border-radius: var(--oc-radius-button);
+  background: var(--oc-surface);
+  color: var(--oc-text-subtle);
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.removeButton:hover {
+  border-color: rgba(198, 40, 40, 0.35);
+  background: var(--oc-danger-bg);
+  color: var(--oc-danger);
+}
+
+.addButton {
+  background: transparent;
+  border: 0;
+  color: var(--oc-blue-primary);
+  font-size: var(--oc-size-body);
+  font-weight: var(--oc-weight-medium);
+  cursor: pointer;
+  padding: var(--oc-space-2) var(--oc-space-3);
+  border-radius: var(--oc-radius-button);
+}
+
+.addButton:hover {
+  background: var(--oc-blue-050);
+}
+
+/* ---------------------------------------------------------------- totaux */
+
+.summary {
+  background: var(--oc-surface);
+  border: 1px solid var(--oc-border);
+  border-radius: var(--oc-radius-card);
+  box-shadow: var(--oc-shadow-sm);
+  padding: var(--oc-space-5);
+  margin-left: auto;
+  width: 100%;
+  max-width: 360px;
+}
+
+.summaryRow {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--oc-space-4);
+  padding: 7px 0;
+  font-size: var(--oc-size-body);
+  color: var(--oc-text-muted);
+}
+
+.summaryTotal {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--oc-space-4);
+  padding-top: var(--oc-space-3);
+  margin-top: var(--oc-space-2);
+  border-top: 1px solid var(--oc-border);
+  font-size: var(--oc-size-section-title);
+  font-weight: var(--oc-weight-semibold);
+}
+
+/* --------------------------------------------------------------- actions */
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: var(--oc-space-4);
+  flex-wrap: wrap;
+  padding-top: var(--oc-space-2);
+}
+
+.notice {
+  flex: 1;
+  min-width: 260px;
+  font-size: var(--oc-size-helper);
+  color: var(--oc-text-subtle);
+}
+
+.notice code {
+  background: var(--oc-blue-050);
+  border-radius: 4px;
+  padding: 1px 5px;
+  font-size: 11px;
+}
+
+.actionButtons {
+  display: flex;
+  gap: var(--oc-space-2);
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--oc-input-height);
+  padding: 0 var(--oc-space-4);
+  border-radius: var(--oc-radius-button);
+  border: 1px solid transparent;
+  font-size: var(--oc-size-body);
+  font-weight: var(--oc-weight-medium);
+  cursor: pointer;
+}
+
+.primary {
+  background: var(--oc-blue-primary);
+  color: var(--oc-white);
+}
+
+.outline {
+  background: var(--oc-surface);
+  border-color: var(--oc-border);
+  color: var(--oc-text);
+}
+
+.button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (max-width: 900px) {
+  .line {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .lineNumbers {
+    flex-wrap: wrap;
+  }
+
+  .lineField {
+    min-width: 90px;
+  }
+}
+
+@media (max-width: 767px) {
+  .summary {
+    max-width: none;
+  }
+
+  .fieldGrid,
+  .line {
+    padding: var(--oc-space-4);
+  }
+}

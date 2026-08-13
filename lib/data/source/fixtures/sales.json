@@ -1,0 +1,43 @@
+{
+ "extra": {
+  "octicode": {
+   "meetings": 34,
+   "cycleDays": 41,
+   "deposits": 96000
+  },
+  "octigrowth": {
+   "meetings": 22,
+   "cycleDays": 28,
+   "deposits": 44000
+  },
+  "octistart": {
+   "meetings": 16,
+   "cycleDays": 35,
+   "deposits": 21000
+  },
+  "octisight": {
+   "meetings": 19,
+   "cycleDays": 63,
+   "deposits": 58000
+  }
+ },
+ "targetMargin": 40,
+ "periods": [
+  "Month",
+  "3 months",
+  "6 months",
+  "Year to date"
+ ],
+ "periodSub": {
+  "Month": "August 2026",
+  "3 months": "June – August 2026",
+  "6 months": "March – August 2026",
+  "Year to date": "January – August 2026"
+ },
+ "periodSpan": {
+  "Month": 1,
+  "3 months": 3,
+  "6 months": 6,
+  "Year to date": 8
+ }
+}

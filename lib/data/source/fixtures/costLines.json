@@ -1,0 +1,111 @@
+{
+ "web-app": [
+  {
+   "who": "Yaaqoub Semlali",
+   "role": "Design",
+   "hours": 60,
+   "rate": 400,
+   "amount": 24000,
+   "kind": "Hourly"
+  },
+  {
+   "who": "Yaaqoub Semlali",
+   "role": "Development",
+   "hours": 70,
+   "rate": 380,
+   "amount": 26600,
+   "kind": "Hourly"
+  },
+  {
+   "who": "Kamal Berhamat",
+   "role": "Oversight",
+   "pctOf": 5,
+   "salary": 32000,
+   "amount": 1600,
+   "kind": "Allocation"
+  },
+  {
+   "who": "External",
+   "role": "Hosting & licences",
+   "basis": "Pass-through",
+   "amount": 6200,
+   "kind": "External"
+  }
+ ],
+ "replatform": [
+  {
+   "who": "Yaaqoub Semlali",
+   "role": "Development",
+   "hours": 45,
+   "rate": 380,
+   "amount": 17100,
+   "kind": "Hourly"
+  },
+  {
+   "who": "Yaaqoub Semlali",
+   "role": "QA",
+   "hours": 15,
+   "rate": 420,
+   "amount": 6300,
+   "kind": "Hourly"
+  },
+  {
+   "who": "Yaaqoub Semlali",
+   "role": "Delivery lead",
+   "pctOf": 6,
+   "salary": 24000,
+   "amount": 1440,
+   "kind": "Allocation"
+  },
+  {
+   "who": "External",
+   "role": "Stock imagery",
+   "basis": "Pass-through",
+   "amount": 2060,
+   "kind": "External"
+  }
+ ],
+ "campaign": [
+  {
+   "who": "Yaaqoub Semlali",
+   "role": "Creative",
+   "hours": 40,
+   "rate": 400,
+   "amount": 16000,
+   "kind": "Hourly"
+  },
+  {
+   "who": "Yaaqoub Semlali",
+   "role": "Account",
+   "pctOf": 12,
+   "salary": 24000,
+   "amount": 2880,
+   "kind": "Allocation"
+  },
+  {
+   "who": "External",
+   "role": "Media buying",
+   "basis": "Pass-through",
+   "amount": 5720,
+   "kind": "External"
+  }
+ ],
+ "portal": [
+  {
+   "who": "Yaaqoub Semlali",
+   "role": "Development",
+   "hours": 14,
+   "rate": 380,
+   "amount": 5320,
+   "kind": "Hourly"
+  },
+  {
+   "who": "Kamal Berhamat",
+   "role": "Oversight",
+   "pctOf": 2.5,
+   "salary": 32000,
+   "amount": 780,
+   "kind": "Allocation"
+  }
+ ]
+}

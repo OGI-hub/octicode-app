@@ -1,0 +1,122 @@
+{
+ "octicode": {
+  "annual": 520000,
+  "lines": [
+   [
+    "Payroll",
+    300000,
+    196000
+   ],
+   [
+    "Marketing",
+    149000,
+    96000
+   ],
+   [
+    "Subcontractors",
+    40000,
+    31000
+   ],
+   [
+    "Software & tools",
+    18000,
+    12600
+   ],
+   [
+    "Office & travel",
+    13000,
+    6100
+   ]
+  ]
+ },
+ "octigrowth": {
+  "annual": 240000,
+  "lines": [
+   [
+    "Payroll",
+    132000,
+    84000
+   ],
+   [
+    "Marketing",
+    66500,
+    44000
+   ],
+   [
+    "Subcontractors",
+    22000,
+    18500
+   ],
+   [
+    "Software & tools",
+    12000,
+    8200
+   ],
+   [
+    "Office & travel",
+    7500,
+    2900
+   ]
+  ]
+ },
+ "octistart": {
+  "annual": 180000,
+  "lines": [
+   [
+    "Payroll",
+    96000,
+    61000
+   ],
+   [
+    "Marketing",
+    65500,
+    47000
+   ],
+   [
+    "Subcontractors",
+    8000,
+    2400
+   ],
+   [
+    "Software & tools",
+    6500,
+    4300
+   ],
+   [
+    "Office & travel",
+    4000,
+    3800
+   ]
+  ]
+ },
+ "octisight": {
+  "annual": 340000,
+  "lines": [
+   [
+    "Payroll",
+    190000,
+    118000
+   ],
+   [
+    "Marketing",
+    135000,
+    92000
+   ],
+   [
+    "Subcontractors",
+    5000,
+    1200
+   ],
+   [
+    "Software & tools",
+    7000,
+    5600
+   ],
+   [
+    "Office & travel",
+    3000,
+    900
+   ]
+  ]
+ }
+}

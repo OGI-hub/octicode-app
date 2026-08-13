@@ -1,0 +1,152 @@
+[
+ {
+  "orgId": "octicode",
+  "date": "12 Aug 2026",
+  "client": "ABC Company",
+  "invoice": "INV-2026-0024",
+  "amount": 10000,
+  "method": "Bank Transfer",
+  "ref": "TRF-88412",
+  "by": "Kamal B."
+ },
+ {
+  "orgId": "octicode",
+  "date": "09 Aug 2026",
+  "client": "XYZ Digital",
+  "invoice": "INV-2026-0023",
+  "amount": 15000,
+  "method": "Card",
+  "ref": "ch_1P92QK",
+  "by": "Kamal B."
+ },
+ {
+  "orgId": "octicode",
+  "date": "05 Aug 2026",
+  "client": "Atlas Retail",
+  "invoice": "INV-2026-0021",
+  "amount": 32000,
+  "method": "Bank Transfer",
+  "ref": "TRF-88109",
+  "by": "Yaaqoub S."
+ },
+ {
+  "orgId": "octicode",
+  "date": "28 Jul 2026",
+  "client": "ABC Company",
+  "invoice": "INV-2026-0019",
+  "amount": 18000,
+  "method": "Cheque",
+  "ref": "CHQ-2214",
+  "by": "Yaaqoub S."
+ },
+ {
+  "orgId": "octicode",
+  "date": "20 Jul 2026",
+  "client": "ABC Company",
+  "invoice": "INV-2026-0024",
+  "amount": 20000,
+  "method": "Bank Transfer",
+  "ref": "TRF-87740",
+  "by": "Kamal B."
+ },
+ {
+  "orgId": "octicode",
+  "date": "15 Jul 2026",
+  "client": "Marina Group",
+  "invoice": "INV-2026-0018",
+  "amount": 19000,
+  "method": "Stripe",
+  "ref": "pi_3Nk2ZP",
+  "by": "Kamal B."
+ },
+ {
+  "orgId": "octigrowth",
+  "date": "11 Aug 2026",
+  "client": "Nexa Media",
+  "invoice": "INV-2026-0112",
+  "amount": 12000,
+  "method": "Bank Transfer",
+  "ref": "TRF-91204",
+  "by": "Yaaqoub S."
+ },
+ {
+  "orgId": "octigrowth",
+  "date": "04 Aug 2026",
+  "client": "Bright Labs",
+  "invoice": "INV-2026-0110",
+  "amount": 18000,
+  "method": "PayPal",
+  "ref": "PP-4471K",
+  "by": "Kamal B."
+ },
+ {
+  "orgId": "octigrowth",
+  "date": "30 Jul 2026",
+  "client": "Souss Logistics",
+  "invoice": "INV-2026-0111",
+  "amount": 16000,
+  "method": "Cash",
+  "ref": "CSH-0091",
+  "by": "Yaaqoub S."
+ },
+ {
+  "orgId": "octistart",
+  "date": "10 Aug 2026",
+  "client": "Kite Studio",
+  "invoice": "INV-2026-0043",
+  "amount": 12000,
+  "method": "Bank Transfer",
+  "ref": "TRF-77031",
+  "by": "Kamal B."
+ },
+ {
+  "orgId": "octistart",
+  "date": "01 Aug 2026",
+  "client": "Zenith Foods",
+  "invoice": "INV-2026-0042",
+  "amount": 8000,
+  "method": "Cheque",
+  "ref": "CHQ-1180",
+  "by": "Yaaqoub S."
+ },
+ {
+  "orgId": "octistart",
+  "date": "26 Jul 2026",
+  "client": "Praxis Legal",
+  "invoice": "INV-2026-0041",
+  "amount": 12000,
+  "method": "Card",
+  "ref": "ch_1M40BX",
+  "by": "Yaaqoub S."
+ },
+ {
+  "orgId": "octisight",
+  "date": "08 Aug 2026",
+  "client": "Northwind Bank",
+  "invoice": "INV-2026-0208",
+  "amount": 24000,
+  "method": "Bank Transfer",
+  "ref": "TRF-66120",
+  "by": "Yaaqoub S."
+ },
+ {
+  "orgId": "octisight",
+  "date": "02 Aug 2026",
+  "client": "Vertex Energy",
+  "invoice": "INV-2026-0206",
+  "amount": 14000,
+  "method": "Card",
+  "ref": "ch_1Q71LM",
+  "by": "Kamal B."
+ },
+ {
+  "orgId": "octisight",
+  "date": "27 Jul 2026",
+  "client": "Helix Health",
+  "invoice": "INV-2026-0207",
+  "amount": 13000,
+  "method": "Bank Transfer",
+  "ref": "TRF-65884",
+  "by": "Yaaqoub S."
+ }
+]

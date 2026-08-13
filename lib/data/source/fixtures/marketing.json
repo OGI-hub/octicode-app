@@ -1,0 +1,245 @@
+{
+ "channels": {
+  "octicode": [
+   {
+    "channel": "Google Ads",
+    "type": "Paid",
+    "spend": 48000,
+    "leads": 62,
+    "deals": 9,
+    "revenue": 196000
+   },
+   {
+    "channel": "Meta Ads",
+    "type": "Paid",
+    "spend": 26000,
+    "leads": 71,
+    "deals": 5,
+    "revenue": 84000
+   },
+   {
+    "channel": "LinkedIn Ads",
+    "type": "Paid",
+    "spend": 31000,
+    "leads": 24,
+    "deals": 6,
+    "revenue": 152000
+   },
+   {
+    "channel": "Organic search",
+    "type": "Owned",
+    "spend": 12000,
+    "leads": 38,
+    "deals": 7,
+    "revenue": 168000
+   },
+   {
+    "channel": "Referral",
+    "type": "Earned",
+    "spend": 6000,
+    "leads": 19,
+    "deals": 8,
+    "revenue": 210000
+   },
+   {
+    "channel": "Email",
+    "type": "Owned",
+    "spend": 4000,
+    "leads": 15,
+    "deals": 3,
+    "revenue": 42000
+   },
+   {
+    "channel": "Events",
+    "type": "Paid",
+    "spend": 22000,
+    "leads": 11,
+    "deals": 2,
+    "revenue": 38000
+   }
+  ],
+  "octigrowth": [
+   {
+    "channel": "Google Ads",
+    "type": "Paid",
+    "spend": 21000,
+    "leads": 44,
+    "deals": 7,
+    "revenue": 96000
+   },
+   {
+    "channel": "Meta Ads",
+    "type": "Paid",
+    "spend": 18000,
+    "leads": 58,
+    "deals": 6,
+    "revenue": 72000
+   },
+   {
+    "channel": "LinkedIn Ads",
+    "type": "Paid",
+    "spend": 9000,
+    "leads": 12,
+    "deals": 2,
+    "revenue": 38000
+   },
+   {
+    "channel": "Organic search",
+    "type": "Owned",
+    "spend": 7000,
+    "leads": 26,
+    "deals": 5,
+    "revenue": 84000
+   },
+   {
+    "channel": "Referral",
+    "type": "Earned",
+    "spend": 3000,
+    "leads": 14,
+    "deals": 6,
+    "revenue": 110000
+   },
+   {
+    "channel": "Email",
+    "type": "Owned",
+    "spend": 2500,
+    "leads": 18,
+    "deals": 4,
+    "revenue": 46000
+   },
+   {
+    "channel": "Events",
+    "type": "Paid",
+    "spend": 6000,
+    "leads": 5,
+    "deals": 1,
+    "revenue": 12000
+   }
+  ],
+  "octistart": [
+   {
+    "channel": "Google Ads",
+    "type": "Paid",
+    "spend": 14000,
+    "leads": 21,
+    "deals": 3,
+    "revenue": 42000
+   },
+   {
+    "channel": "Meta Ads",
+    "type": "Paid",
+    "spend": 9000,
+    "leads": 33,
+    "deals": 2,
+    "revenue": 18000
+   },
+   {
+    "channel": "LinkedIn Ads",
+    "type": "Paid",
+    "spend": 16000,
+    "leads": 17,
+    "deals": 4,
+    "revenue": 72000
+   },
+   {
+    "channel": "Organic search",
+    "type": "Owned",
+    "spend": 5000,
+    "leads": 14,
+    "deals": 3,
+    "revenue": 45000
+   },
+   {
+    "channel": "Referral",
+    "type": "Earned",
+    "spend": 2000,
+    "leads": 9,
+    "deals": 4,
+    "revenue": 68000
+   },
+   {
+    "channel": "Email",
+    "type": "Owned",
+    "spend": 1500,
+    "leads": 7,
+    "deals": 1,
+    "revenue": 9000
+   },
+   {
+    "channel": "Events",
+    "type": "Paid",
+    "spend": 18000,
+    "leads": 8,
+    "deals": 2,
+    "revenue": 26000
+   }
+  ],
+  "octisight": [
+   {
+    "channel": "Google Ads",
+    "type": "Paid",
+    "spend": 36000,
+    "leads": 29,
+    "deals": 4,
+    "revenue": 88000
+   },
+   {
+    "channel": "Meta Ads",
+    "type": "Paid",
+    "spend": 11000,
+    "leads": 26,
+    "deals": 1,
+    "revenue": 14000
+   },
+   {
+    "channel": "LinkedIn Ads",
+    "type": "Paid",
+    "spend": 44000,
+    "leads": 31,
+    "deals": 8,
+    "revenue": 224000
+   },
+   {
+    "channel": "Organic search",
+    "type": "Owned",
+    "spend": 9000,
+    "leads": 17,
+    "deals": 4,
+    "revenue": 96000
+   },
+   {
+    "channel": "Referral",
+    "type": "Earned",
+    "spend": 4000,
+    "leads": 8,
+    "deals": 3,
+    "revenue": 84000
+   },
+   {
+    "channel": "Email",
+    "type": "Owned",
+    "spend": 3000,
+    "leads": 12,
+    "deals": 2,
+    "revenue": 34000
+   },
+   {
+    "channel": "Events",
+    "type": "Paid",
+    "spend": 28000,
+    "leads": 9,
+    "deals": 3,
+    "revenue": 72000
+   }
+  ]
+ },
+ "tints": {
+  "Google Ads": "#0D47A1",
+  "Meta Ads": "#2196F3",
+  "LinkedIn Ads": "#3F51B5",
+  "Organic search": "#093679",
+  "Referral": "#64B5F6",
+  "Email": "#7986CB",
+  "Events": "#90A4AE"
+ }
+}

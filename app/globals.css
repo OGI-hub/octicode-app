@@ -1,0 +1,92 @@
+@import '../styles/tokens.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--oc-canvas);
+  color: var(--oc-text);
+  font-family: var(--oc-font);
+  font-size: var(--oc-size-body);
+  font-weight: var(--oc-weight-regular);
+  -webkit-font-smoothing: antialiased;
+  /* Les chiffres alignés verticalement dans les tableaux de montants :
+     sans ça, une colonne de totaux devient illisible. */
+  font-variant-numeric: tabular-nums;
+}
+
+a {
+  color: var(--oc-blue-primary);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--oc-blue-primary-hover);
+}
+
+input,
+select,
+textarea,
+button {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
+}
+
+/* Le brief §9 exige un focus visible qui ne repose pas sur la couleur seule :
+   un contour de 2 px plus un décalage, présent sur tout élément focalisable. */
+:focus-visible {
+  outline: 2px solid var(--oc-blue-secondary);
+  outline-offset: 2px;
+  border-radius: var(--oc-radius-button);
+}
+
+::-webkit-scrollbar {
+  width: 11px;
+  height: 11px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--oc-scrollbar);
+  border-radius: 8px;
+  border: 3px solid transparent;
+  background-clip: content-box;
+}
+
+/* Visible pour les lecteurs d'écran, invisible à l'œil. */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

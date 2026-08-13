@@ -1,0 +1,685 @@
+.shell {
+  display: flex;
+  min-height: 100vh;
+  background: var(--oc-canvas);
+}
+
+/* ---------------------------------------------------------------- sidebar */
+
+.sidebar {
+  width: var(--oc-sidebar-width);
+  flex: none;
+  background: var(--oc-surface);
+  border-right: 1px solid var(--oc-border);
+  display: flex;
+  flex-direction: column;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  /* Brief §4 : zone de respiration au moins égale à la hauteur des lettres
+     du logotype. */
+  padding: 18px 20px 14px;
+  color: var(--oc-text);
+}
+
+.brand:hover {
+  color: var(--oc-text);
+}
+
+.brandMark {
+  width: 26px;
+  height: 26px;
+  flex: none;
+}
+
+.brandWord {
+  font-size: var(--oc-size-card-title);
+  font-weight: var(--oc-weight-semibold);
+  letter-spacing: -0.005em;
+}
+
+.orgArea {
+  padding: 4px 12px 10px;
+  position: relative;
+}
+
+.orgButton {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: var(--oc-space-2);
+  background: var(--oc-surface);
+  border: 1px solid var(--oc-border);
+  border-radius: var(--oc-radius-card);
+  cursor: pointer;
+  text-align: left;
+  box-shadow: var(--oc-shadow-sm);
+}
+
+.orgButton:hover {
+  border-color: var(--oc-border-strong);
+}
+
+.orgBadge {
+  width: 28px;
+  height: 28px;
+  flex: none;
+  border-radius: var(--oc-radius-button);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: var(--oc-weight-medium);
+  font-size: var(--oc-size-label);
+  color: var(--oc-white);
+}
+
+.orgText {
+  flex: 1;
+  min-width: 0;
+}
+
+.orgName {
+  display: block;
+  font-weight: var(--oc-weight-semibold);
+  font-size: var(--oc-size-body);
+  color: var(--oc-text);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.orgPlan {
+  display: block;
+  font-size: var(--oc-size-micro);
+  color: var(--oc-text-subtle);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.orgMenu {
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  top: 50px;
+  z-index: 40;
+  background: var(--oc-surface);
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  border-radius: 12px;
+  box-shadow: var(--oc-shadow-lg);
+  padding: 6px;
+}
+
+.orgOption {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: var(--oc-space-2);
+  background: transparent;
+  border: 0;
+  border-radius: var(--oc-radius-button);
+  cursor: pointer;
+  text-align: left;
+}
+
+.orgOption:hover {
+  background: var(--oc-blue-050);
+}
+
+.orgOptionActive {
+  background: var(--oc-blue-100);
+}
+
+.orgOptionBadge {
+  width: 24px;
+  height: 24px;
+  flex: none;
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: var(--oc-weight-medium);
+  font-size: 11px;
+  color: var(--oc-white);
+}
+
+.orgOptionName {
+  flex: 1;
+  font-weight: var(--oc-weight-medium);
+  font-size: var(--oc-size-body);
+  color: var(--oc-text);
+}
+
+.orgOptionMeta {
+  font-size: var(--oc-size-helper);
+  color: var(--oc-text-subtle);
+}
+
+/* ------------------------------------------------------------------- nav */
+
+.nav {
+  flex: 1;
+  padding: 4px 10px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  overflow-y: auto;
+}
+
+.navGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.navGroupLabel {
+  padding: 14px 10px 5px;
+  font-weight: var(--oc-weight-medium);
+  font-size: 11px;
+  letter-spacing: 0.09em;
+  color: var(--oc-text-faint);
+  text-transform: uppercase;
+}
+
+.navItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: var(--oc-space-2) 10px;
+  border: 0;
+  border-radius: var(--oc-radius-button);
+  cursor: pointer;
+  text-align: left;
+  background: transparent;
+  color: var(--oc-text-muted);
+  font-weight: var(--oc-weight-medium);
+  font-size: var(--oc-size-body);
+}
+
+.navItem:hover {
+  background: var(--oc-blue-100);
+  color: var(--oc-text);
+}
+
+/* Le brief §2 demande « fond bleu pâle avec texte #0D47A1 » pour l'élément
+   de navigation sélectionné — jamais un aplat bleu plein. */
+.navItemActive,
+.navItemActive:hover {
+  background: var(--oc-blue-100);
+  color: var(--oc-blue-primary);
+  font-weight: var(--oc-weight-semibold);
+}
+
+/* Ces entrées ne sont pas cliquables, mais elles restent du texte informatif :
+   elles doivent donc passer AA comme le reste. L'inactivité est portée par
+   l'absence de survol et par le libellé « à venir », pas par un gris illisible. */
+.navItemSoon {
+  color: #6a6a6a;
+  cursor: default;
+  font-weight: var(--oc-weight-regular);
+}
+
+.navItemSoon:hover {
+  background: transparent;
+  color: #6a6a6a;
+}
+
+.navIcon {
+  flex: none;
+  opacity: 0.85;
+}
+
+.navLabel {
+  flex: 1;
+}
+
+.navCount {
+  font-weight: var(--oc-weight-regular);
+  font-size: var(--oc-size-micro);
+  color: var(--oc-text-faint);
+}
+
+.soonTag {
+  font-weight: var(--oc-weight-medium);
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  color: #666666;
+  border: 1px solid var(--oc-border-soft);
+  border-radius: var(--oc-radius-pill);
+  padding: 1px 6px;
+}
+
+.navFoot {
+  padding: var(--oc-space-2) 10px 14px;
+  border-top: 1px solid var(--oc-border-soft);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+/* ---------------------------------------------------------------- topbar */
+
+.main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.topbar {
+  height: var(--oc-topbar-height);
+  flex: none;
+  background: var(--oc-surface);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.09);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 0 22px;
+  position: sticky;
+  top: 0;
+  z-index: 30;
+}
+
+.burger {
+  display: none;
+  width: var(--oc-touch-target);
+  height: var(--oc-touch-target);
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: 1px solid var(--oc-border);
+  border-radius: var(--oc-radius-button);
+  cursor: pointer;
+  color: var(--oc-text);
+}
+
+.search {
+  flex: 1;
+  max-width: 420px;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.searchIcon {
+  position: absolute;
+  left: 11px;
+  color: var(--oc-text-faint);
+  pointer-events: none;
+}
+
+.searchInput {
+  width: 100%;
+  height: var(--oc-input-height);
+  padding: 0 12px 0 34px;
+  border: 1px solid var(--oc-border);
+  border-radius: var(--oc-radius-input);
+  background: var(--oc-canvas);
+  color: var(--oc-text);
+  font-size: var(--oc-size-body);
+}
+
+.searchInput::placeholder {
+  color: var(--oc-text-faint);
+}
+
+.searchInput:focus {
+  background: var(--oc-surface);
+  border-color: var(--oc-blue-secondary);
+}
+
+.results {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 46px;
+  background: var(--oc-surface);
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  border-radius: 12px;
+  box-shadow: var(--oc-shadow-lg);
+  padding: 6px;
+  max-height: 340px;
+  overflow-y: auto;
+  z-index: 50;
+}
+
+.result {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: var(--oc-space-2) 10px;
+  border-radius: var(--oc-radius-button);
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  text-align: left;
+  color: var(--oc-text);
+}
+
+.result:hover {
+  background: var(--oc-blue-050);
+}
+
+.resultKind {
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--oc-text-faint);
+  border: 1px solid var(--oc-border-soft);
+  border-radius: var(--oc-radius-pill);
+  padding: 2px 7px;
+  flex: none;
+}
+
+.resultLabel {
+  flex: 1;
+  font-size: var(--oc-size-body);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.resultMeta {
+  font-size: var(--oc-size-helper);
+  color: var(--oc-text-subtle);
+  flex: none;
+}
+
+.empty {
+  padding: 14px 10px;
+  font-size: var(--oc-size-body);
+  color: var(--oc-text-subtle);
+}
+
+.spacer {
+  flex: 1;
+}
+
+.currency {
+  font-size: var(--oc-size-helper);
+  color: var(--oc-text-subtle);
+  border: 1px solid var(--oc-border);
+  border-radius: var(--oc-radius-pill);
+  padding: 5px 11px;
+  white-space: nowrap;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 4px 8px 4px 4px;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: var(--oc-radius-button);
+  cursor: pointer;
+  text-align: left;
+  min-height: var(--oc-touch-target);
+}
+
+.profile:hover {
+  background: var(--oc-blue-050);
+  border-color: var(--oc-border);
+}
+
+.avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--oc-blue-primary);
+  color: var(--oc-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: var(--oc-weight-medium);
+  font-size: var(--oc-size-label);
+  flex: none;
+}
+
+.profileText {
+  min-width: 0;
+}
+
+.profileName {
+  display: block;
+  font-weight: var(--oc-weight-medium);
+  font-size: var(--oc-size-label);
+  white-space: nowrap;
+}
+
+.profileRole {
+  display: block;
+  font-size: var(--oc-size-micro);
+  color: var(--oc-text-subtle);
+  white-space: nowrap;
+}
+
+.content {
+  flex: 1;
+  padding: var(--oc-space-5) 22px var(--oc-space-7);
+  min-width: 0;
+}
+
+.scrim {
+  display: none;
+}
+
+/* ------------------------------------------------------------ responsive */
+
+/* Tablette paysage : la barre latérale se rétracte en rail d'icônes. Les
+   libellés disparaissent, la structure reste. */
+@media (max-width: 1180px) and (min-width: 861px) {
+  .sidebar {
+    width: 68px;
+  }
+
+  .orgText,
+  .brandWord,
+  .navLabel,
+  .navCount,
+  .navGroupLabel,
+  .soonTag,
+  .orgChevron {
+    display: none;
+  }
+
+  .navItem {
+    justify-content: center;
+    padding: 10px;
+  }
+
+  .brand {
+    justify-content: center;
+    padding: 16px 8px 12px;
+  }
+
+  .orgButton {
+    justify-content: center;
+    padding: 6px;
+  }
+
+  .orgMenu {
+    left: 10px;
+    width: 240px;
+    right: auto;
+  }
+}
+
+/* Tablette portrait et mobile : la barre latérale devient un tiroir. */
+@media (max-width: 860px) {
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 60;
+    transform: translateX(-100%);
+    transition: transform 0.22s ease;
+    box-shadow: var(--oc-shadow-lg);
+  }
+
+  .sidebarOpen {
+    transform: translateX(0);
+  }
+
+  .scrim {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.35);
+    z-index: 55;
+    border: 0;
+  }
+
+  .burger {
+    display: flex;
+  }
+
+  .topbar {
+    padding: 0 14px;
+    gap: 10px;
+  }
+
+  .content {
+    padding: var(--oc-space-4) 14px var(--oc-space-6);
+  }
+
+  .profileText,
+  .currency {
+    display: none;
+  }
+}
+
+@media (max-width: 560px) {
+  .search {
+    max-width: none;
+  }
+}
+
+/* ---------------------------------------------------------- menu profil */
+
+.profileWrap {
+  position: relative;
+  flex: none;
+}
+
+.profileChevron {
+  flex: none;
+  color: var(--oc-text-subtle);
+}
+
+.profileMenu {
+  position: absolute;
+  right: 0;
+  top: 48px;
+  width: 300px;
+  background: var(--oc-surface);
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  border-radius: 12px;
+  box-shadow: var(--oc-shadow-lg);
+  padding: 8px;
+  z-index: 60;
+}
+
+.profileMenuLabel {
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--oc-text-faint);
+  font-weight: var(--oc-weight-medium);
+  padding: 6px 8px 4px;
+}
+
+.profileOption {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px;
+  background: transparent;
+  border: 0;
+  border-radius: var(--oc-radius-button);
+  cursor: pointer;
+  text-align: left;
+  color: var(--oc-text);
+}
+
+.profileOption:hover {
+  background: var(--oc-blue-050);
+}
+
+.profileOptionActive {
+  background: var(--oc-blue-100);
+  color: var(--oc-blue-primary);
+}
+
+.profileOptionAvatar {
+  width: 32px;
+  height: 32px;
+  flex: none;
+  border-radius: 50%;
+  background: var(--oc-blue-primary);
+  color: var(--oc-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--oc-size-helper);
+  font-weight: var(--oc-weight-medium);
+}
+
+.profileOptionText {
+  flex: 1;
+  min-width: 0;
+}
+
+.profileOptionName {
+  display: block;
+  font-size: var(--oc-size-label);
+  font-weight: var(--oc-weight-medium);
+}
+
+.profileOptionRole {
+  display: block;
+  font-size: 11px;
+  color: var(--oc-text-subtle);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.profileDivider {
+  height: 1px;
+  background: var(--oc-border-soft);
+  margin: 6px 4px;
+}
+
+.profileLink {
+  display: block;
+  padding: 8px;
+  border-radius: var(--oc-radius-button);
+  font-size: var(--oc-size-body);
+  font-weight: var(--oc-weight-medium);
+  color: var(--oc-text);
+}
+
+.profileLink:hover {
+  background: var(--oc-blue-050);
+  color: var(--oc-blue-primary);
+}
+
+.profileNote {
+  font-size: 11px;
+  line-height: 1.45;
+  color: var(--oc-text-subtle);
+  padding: 8px;
+  border-top: 1px solid var(--oc-border-soft);
+  margin-top: 6px;
+}

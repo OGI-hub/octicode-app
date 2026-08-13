@@ -1,0 +1,87 @@
+{
+ "people": [
+  {
+   "name": "Kamal Berhamat",
+   "role": "CEO · Commercial & comptes",
+   "rate": 650,
+   "salary": 32000
+  },
+  {
+   "name": "Yaaqoub Semlali",
+   "role": "CTO · Technique & delivery",
+   "rate": 620,
+   "salary": 30000
+  }
+ ],
+ "bookings": {
+  "Kamal Berhamat": [
+   [
+    "Dealer portal",
+    6
+   ],
+   [
+    "Retail replatform",
+    8
+   ],
+   [
+    "Brand campaign",
+    6
+   ],
+   [
+    "Ops dashboard",
+    4
+   ]
+  ],
+  "Yaaqoub Semlali": [
+   [
+    "Website & mobile app",
+    20
+   ],
+   [
+    "Retail replatform",
+    10
+   ],
+   [
+    "Legal portal",
+    6
+   ]
+  ]
+ },
+ "needsStaff": [
+  {
+   "project": "Ops dashboard",
+   "client": "Tanger Freight",
+   "role": "Backend developer",
+   "hours": 16,
+   "from": "W34"
+  },
+  {
+   "project": "E-commerce build",
+   "client": "Rif Organics",
+   "role": "Designer",
+   "hours": 12,
+   "from": "W35"
+  }
+ ],
+ "weekHours": 40,
+ "weekVar": [
+  0.9,
+  1,
+  1.05,
+  1.1,
+  1.05,
+  0.95,
+  0.9,
+  0.85
+ ],
+ "weeks": [
+  "W32",
+  "W33",
+  "W34",
+  "W35",
+  "W36",
+  "W37",
+  "W38",
+  "W39"
+ ]
+}
